@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://linuxsentra.com/"><strong>LinuxSentra</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/jaafar-suliman/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/LinuxSentra/LinuxSentra/blob/main/PROJECTS.md"><strong>Project guide</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/LinuxSentra?tab=repositories"><strong>Repositories</strong></a>
 </p>
 
