@@ -1,37 +1,31 @@
-<div align="center">
+<img src="https://raw.githubusercontent.com/LinuxSentra/LinuxSentra/main/assets/header.svg" width="100%" alt="Jaafar Suliman — IT Infrastructure Engineer at LinuxSentra">
 
-# Jaafar Suliman
+<p align="center">
+  <a href="https://linuxsentra.com/"><strong>LinuxSentra</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/jaafar-suliman/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/LinuxSentra?tab=repositories"><strong>Repositories</strong></a>
+</p>
 
-**IT Infrastructure Engineer** &nbsp;·&nbsp; Systems Administration &nbsp;·&nbsp; Network Operations
+I’m **Jaafar**, an infrastructure engineer based in **Erbil, Iraq**. I’ve led IT operations across three schools, from account access and classroom connectivity to server maintenance. At **LinuxSentra**, I build tools for monitoring services and automating everyday administration.
 
-[LinuxSentra](https://linuxsentra.com/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/jaafar-suliman/) &nbsp; / &nbsp; [Public repositories](https://github.com/Jaafar0941499966?tab=repositories)
+## Infrastructure & operations
 
-</div>
-
----
-
-I work across Linux, Windows Server and enterprise networks. My background includes leading IT operations for three schools, where keeping classrooms connected meant looking after everything from user accounts to servers and network equipment.
-
-At **LinuxSentra**, I build tools for service monitoring and routine administration.
-
-**[IT service handover checklist](https://github.com/Jaafar0941499966/Jaafar0941499966/blob/main/templates/service-handover.md)** · A reusable template for transferring ownership, testing a service from a user’s perspective and documenting recovery readiness.
-
-## Infrastructure and operations
-
-| Area | What I work on |
+| Focus | Technologies |
 | :--- | :--- |
-| Systems and identity | Linux, Windows Server, Active Directory, Group Policy and Microsoft 365 |
-| Networking | Switching, VLANs, DNS, DHCP, VPNs and FortiGate firewalls |
-| Virtualization and recovery | VMware vSphere, Proxmox VE, Hyper-V and Veeam |
-| Monitoring and automation | Wazuh, Grafana, Docker, PowerShell, Bash and Python |
+| **Systems & identity** | Linux, Windows Server, Active Directory, Group Policy, Microsoft 365 |
+| **Networks** | FortiGate, VLANs, DNS, DHCP, VPNs |
+| **Virtualization & recovery** | VMware vSphere, Proxmox VE, Hyper-V, Veeam |
+| **Observability & automation** | Wazuh, Grafana, Docker, PowerShell, Bash, Python |
 
-## Selected code
+### [IT service handover checklist ↗](https://github.com/LinuxSentra/LinuxSentra/blob/main/templates/service-handover.md)
 
-| Project | Where to start |
+A template for handing a service to another engineer. It covers ownership, a user acceptance test, recovery checks and open issues.
+
+## Selected projects
+
+| Project | Code to explore |
 | :--- | :--- |
-| [Image Resizer](https://github.com/Jaafar0941499966/image-resizer-electron) | Follow an image from the Electron interface to [local processing and file output](https://github.com/Jaafar0941499966/image-resizer-electron/blob/main/main.js). |
-| [React Native Calculator](https://github.com/Jaafar0941499966/React_native) | See how the [TypeScript keypad](https://github.com/Jaafar0941499966/React_native/blob/main/my-calculator/src/components/MyKeyboard.tsx) handles operands, operations and results. |
-| [Snake in Python](https://github.com/Jaafar0941499966/Snake.py) | Explore the [Pygame loop](https://github.com/Jaafar0941499966/Snake.py/blob/main/snake.py) that separates movement timing from rendering. |
-| [Portfolio website](https://github.com/Jaafar0941499966/Jaafar_portfolio) | Browse an earlier portfolio and its [navigation, tabs and carousel controls](https://github.com/Jaafar0941499966/Jaafar_portfolio/blob/main/js/script.js). |
-
-**Based in Erbil, Iraq** &nbsp;·&nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/jaafar-suliman/)
+| **[Image Resizer](https://github.com/LinuxSentra/image-resizer-electron)** | [Electron & JavaScript](https://github.com/LinuxSentra/image-resizer-electron/blob/main/main.js) · Resize an image locally and open the output folder. |
+| **[Mobile Calculator](https://github.com/LinuxSentra/React_native)** | [React Native & TypeScript](https://github.com/LinuxSentra/React_native/blob/main/my-calculator/src/components/MyKeyboard.tsx) · Handle keypad input, operations and results. |
+| **[Snake](https://github.com/LinuxSentra/Snake.py)** | [Python & Pygame](https://github.com/LinuxSentra/Snake.py/blob/main/snake.py) · Separate movement timing from rendering. |
+| **[Portfolio](https://github.com/LinuxSentra/Jaafar_portfolio)** | [HTML, CSS & JavaScript](https://github.com/LinuxSentra/Jaafar_portfolio/blob/main/js/script.js) · Explore mobile navigation, tabs and carousel controls. |
