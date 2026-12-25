@@ -24,3 +24,5 @@ Assign ownership, verify recovery procedures and record what still needs attenti
 
 **[Service acceptance guide](https://github.com/LinuxSentra/LinuxSentra/blob/main/PROJECTS.md)**  
 Check a service from the user's perspective and decide whether it is ready for handover.
+
+<img src="https://raw.githubusercontent.com/LinuxSentra/LinuxSentra/main/assets/linuxsentra-grid.svg" width="100%" alt="LinuxSentra in a grid of green squares">
